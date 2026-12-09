@@ -1,5 +1,7 @@
 # Rorth
 
+[Documentation](https://undrdsk0m.github.io/Rorth/) · [Start the tutorial](https://undrdsk0m.github.io/Rorth/first-program/)
+
 Rorth is a standalone Rust interpreter derived from [PyForth](https://github.com/UndrDsk0M/PyForth). It executes a subset of the same Forth+ source files as the Python reference interpreter. From the repository root, build the release binary and try the shared example.
 
 ```sh
