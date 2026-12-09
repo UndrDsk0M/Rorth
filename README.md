@@ -1,8 +1,20 @@
 # Rorth
 
-[Documentation](https://undrdsk0m.github.io/Rorth/) · [Start the tutorial](https://undrdsk0m.github.io/Rorth/first-program/)
+Rorth is a standalone Rust interpreter derived from [PyForth](https://github.com/UndrDsk0M/PyForth). It executes a subset of the same Forth+ source files as the Python reference interpreter.
 
-Rorth is a standalone Rust interpreter derived from [PyForth](https://github.com/UndrDsk0M/PyForth). It executes a subset of the same Forth+ source files as the Python reference interpreter. From the repository root, build the release binary and try the shared example.
+## Documentation and tutorial
+
+Follow the three lessons in order, or use the [documentation home](https://undrdsk0m.github.io/Rorth/) to jump to a topic.
+
+1. [Run your first file](https://undrdsk0m.github.io/Rorth/first-program/) — build Rorth, run a ticket-price calculation, and read a stack error.
+2. [Define words and loops](https://undrdsk0m.github.io/Rorth/control-flow/) — reuse a calculation, choose a branch, and repeat an operation.
+3. [Update a record](https://undrdsk0m.github.io/Rorth/records/) — read a field and return an updated record while preserving the original.
+
+For a quick lookup, use the [language and CLI reference](https://undrdsk0m.github.io/Rorth/reference/). It lists operand order, supported words, and execution limits.
+
+## Quick start
+
+From the repository root, build the release binary and try the shared example.
 
 ```sh
 cargo build --release --locked
